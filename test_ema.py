@@ -14,5 +14,8 @@ class T(unittest.TestCase):
             m.ema([1.0], 0.0)
 
 
+    def test_halflife(self):
+        self.assertAlmostEqual(m.alpha_from_halflife(1), 0.5)
+
 if __name__ == "__main__":
     unittest.main()

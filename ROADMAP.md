@@ -8,7 +8,7 @@ Prepared before the code. v1 boxes are checked only after the tests pass.
 - [x] `python -m unittest test_ema.py` passes
 
 ## Later
-- [ ] alpha chosen from a half-life
+- [x] alpha chosen from a half-life
 - [ ] A second series of bias-corrected averages
 
 ## Not in this repository
